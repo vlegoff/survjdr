@@ -85,8 +85,7 @@ e.g. `LearnerSurvJIVE$new()$param_set`.
  
 ### Single-stage learners
  
-These do not use the two-stage scheme; they fit one penalized Cox model on the
-original features.
+These do not use the two-stage scheme but are compared in the benchmark (<https://arxiv.org/abs/2611.32382>).
  
 | Class | Id | Method | Main parameters | Underlying package |
 |-------|----|--------|-----------------|--------------------|
