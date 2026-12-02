@@ -74,11 +74,11 @@ e.g. `LearnerSurvJIVE$new()$param_set`.
 | `LearnerSurvSJIVE` | `surv.sjive` | Supervised JIVE | `rankJ`, `rankA`, `eta`, `max.iter` | `sup.r.jive` |
 | `LearnerSurvMOFA` | `surv.mofa` | MOFA (multi-omics factor analysis) | `num_factors`, `hvg`, `likelihoods`, `convergence_mode`, `iter` | `MOFA2` (+ `reticulate`) |
 | `LearnerSurvMCIA` | `surv.omicade4` | MCIA (multiple co-inertia analysis) | `cia.nf`, `pred_mode` | `omicade4` |
-| `LearnerSurvNMF` | `surv.nmf` | NMF on min-max normalized blocks | `k`, `n.ini`, `maxiter`, `weights` | `NMF` |
-| `LearnerSurvNMF` (in `learner_intnmf_surv.R`) | `surv.intnmf` | IntNMF (integrative NMF) | `k`, `n.ini`, `maxiter`, `weights` | `IntNMF` |
+| `LearnerSurvNMF` (Experimental) | `surv.nmf` | NMF on min-max normalized blocks | `k`, `n.ini`, `maxiter`, `weights` | `NMF` |
+| `LearnerSurvIntNMF` | `surv.intnmf` | IntNMF (integrative NMF) | `k`, `n.ini`, `maxiter`, `weights` | `IntNMF` |
 | `LearnerSurvRGCCA` | `surv.rgcca` | RGCCA (regularized generalized CCA) | `tau`, `ncomp`, `scheme`, `init`, `supervised`, `supervised_mode` | `RGCCA` |
 | `LearnerSurvSGCCA` | `surv.sgcca` | SGCCA (sparse GCCA) | `sparsity`, `ncomp`, `scheme`, `supervised` | `RGCCA` |
-| `LearnerSurvRGCCA` (in `learner_netsgcca.R`) | `surv.netsgcca` | Sparse GCCA with graph Laplacians | `graph_laplacians`, `sparsity`, `lambda`, `ncomp`, `scheme` | `RGCCA` |
+| `LearnerSurvnetSGCCA` (Experimental) | `surv.netsgcca` | Sparse GCCA with graph Laplacians | `graph_laplacians`, `sparsity`, `lambda`, `ncomp`, `scheme` | `RGCCA` |
 | `LearnerSurvPCAJ` | `surv.pca_joint` | PCA on the concatenation of all blocks | `rankJ`, `center`, `scale`, `norm` | `ade4` |
 | `LearnerSurvPCAI` | `surv.pca_indiv` | PCA on individual blocks | `rankA`, `center`, `scale`, `norm` | `ade4` |
 | `LearnertFOBI` | `surv.tFOBI` | Tensor PCA + tensor ICA (tFOBI / tJADE) | `rankPCA`, `tICA` | `tensorBSS` |
