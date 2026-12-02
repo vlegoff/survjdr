@@ -1,5 +1,5 @@
 #' @export
-LearnerSurvNMF = R6::R6Class("LearnerSurvNMF",
+LearnerSurvIntNMF = R6::R6Class("LearnerSurvIntNMF",
   inherit = LearnerSeqMod,
   public = list(
     #' @description
@@ -77,7 +77,7 @@ LearnerSurvNMF = R6::R6Class("LearnerSurvNMF",
             norms=norms/p
             weights=max(norms)/norms
         }
-        else if(length(blocks)==length(pars$weights)) weights=pars$weights
+        else if(length(pars$blocks)==length(pars$weights)) weights=pars$weights
         else stop("weights and blocks should have the same length")
 
         nmf_fit = mlr3misc::invoke(IntNMF::nmf.mnnals,
@@ -103,4 +103,4 @@ LearnerSurvNMF = R6::R6Class("LearnerSurvNMF",
   )
 )
 
-.extralrns_dict$add("surv.intnmf", LearnerSurvNMF)
+.extralrns_dict$add("surv.intnmf", LearnerSurvIntNMF)

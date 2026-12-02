@@ -23,7 +23,7 @@ LearnerSurvPCAI = R6::R6Class("LearnerSurvPCAI",
       param_set$values = param_set$default
 
       super$initialize(
-        id = "surv.pca_joint",
+        id = "surv.pca_indiv",
         packages = c("ade4", "mlr3misc"),
         feature_types = c("integer", "numeric", "factor"),
         predict_types = c("crank", "lp", "distr"),

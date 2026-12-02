@@ -22,7 +22,7 @@ LearnerSurvJIVE = R6::R6Class("LearnerSurvJIVE",
 
       super$initialize(
         id = "surv.jive",
-        packages = c("RGCCA", "mlr3misc"),
+        packages = c("r.jive", "mlr3misc"),
         feature_types = c("integer", "numeric", "factor"),
         predict_types = c("crank", "lp", "distr"),
         param_set = param_set,

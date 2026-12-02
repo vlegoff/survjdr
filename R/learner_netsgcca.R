@@ -1,5 +1,5 @@
 #' @export
-LearnerSurvRGCCA = R6::R6Class("LearnerSurvRGCCA",
+LearnerSurvnetSGCCA = R6::R6Class("LearnerSurvnetSGCCA",
   inherit = LearnerSeqMod,
   public = list(
     #' @description
@@ -27,7 +27,7 @@ LearnerSurvRGCCA = R6::R6Class("LearnerSurvRGCCA",
       param_set$values = param_set$default
 
       super$initialize(
-        id = "surv.rgcca",
+        id = "surv.netsgcca",
         packages = c("RGCCA", "mlr3misc"),
         feature_types = c("integer", "numeric", "factor"),
         predict_types = c("crank", "lp", "distr"),
@@ -125,4 +125,4 @@ LearnerSurvRGCCA = R6::R6Class("LearnerSurvRGCCA",
 )
 
 #mlr3::mlr_learners$add("surv.rgcca", LearnerSurvRGCCA)
-.extralrns_dict$add("surv.netsgcca", LearnerSurvRGCCA)
+.extralrns_dict$add("surv.netsgcca", LearnerSurvnetSGCCA)
